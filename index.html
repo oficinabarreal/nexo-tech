@@ -36,11 +36,11 @@
             <div class="label">Artículos hoy</div>
         </div>
         <div class="stat">
-            <div class="num">3</div>
+            <div class="num">4</div>
             <div class="label">Categorías</div>
         </div>
         <div class="stat">
-            <div class="num">5</div>
+            <div class="num">3</div>
             <div class="label">Fuentes</div>
         </div>
     </section>
@@ -55,9 +55,9 @@
     new Chart(document.getElementById('categoryChart'), {
         type: 'doughnut',
         data: {
-            labels: ["Tech", "Gadgets", "IA/ML"],
+            labels: ["Android", "Tech", "Gadgets", "IA/ML"],
             datasets: [{
-                data: [7, 1, 2],
+                data: [1, 7, 1, 1],
                 backgroundColor: ['#ff0044', '#00ccff', '#00ff88', '#ffaa00', '#aa44ff']
             }]
         },
@@ -76,6 +76,19 @@
         <h2>🔥 Últimas noticias</h2>
         <div class="card-grid">
             
+<div class="card" data-category="android">
+    <div class="card-header">
+        <span class="category category-android">Android</span>
+        <span class="trend">🔥 5</span>
+    </div>
+    <h2><a href="articles/article.html">Deals: Galaxy Fold 8 $450 off + FREE Buds, Pixelsnap Stand $24, Pixel Watch 5 $115 off, Lenovo Idea Tab $110 off, more</a></h2>
+    <p>You can still land Pixel Watch 5 starting from $285 ($115 off and even lower than the official Black Friday price) as well as the ongoing official discounts on the Pixel 11 lineup at up to $400 off, b</p>
+    <div class="card-footer">
+        <span>9to5google</span>
+        <span>Wed, 02 Dec 2026</span>
+    </div>
+</div>
+
 <div class="card" data-category="tech_news">
     <div class="card-header">
         <span class="category category-tech_news">Tech</span>
@@ -94,11 +107,11 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">Google fixes Authenticator bug that locked iPhone users out of their accounts</a></h2>
-    <p>The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.</p>
+    <h2><a href="articles/article.html">AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend</a></h2>
+    <p>AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Tue, 01 Dec 2026</span>
+        <span>Thu, 03 Dec 2026</span>
     </div>
 </div>
 
@@ -107,11 +120,11 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">Meta is launching a new app to help you find local events</a></h2>
-    <p>Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be ava</p>
+    <h2><a href="articles/article.html">Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores</a></h2>
+    <p>The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to </p>
     <div class="card-footer">
-        <span>theverge</span>
-        <span>2026-12-01T15:18</span>
+        <span>techcrunch</span>
+        <span>Wed, 02 Dec 2026</span>
     </div>
 </div>
 
@@ -159,19 +172,6 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">Opami says its privacy model misses 8.3% of private data, Google 59.5%</a></h2>
-    <p>Lisbon startup Opami launched Opami Protect on Wednesday, a model built to hide private data in a text before an AI reads it. On Opami’s own benchmark it hid 91.7% of the private details in full. Goog</p>
-    <div class="card-footer">
-        <span>the_next_web_ai</span>
-        <span>Wed, 02 Dec 2026</span>
-    </div>
-</div>
-
-<div class="card" data-category="tech_news">
-    <div class="card-header">
-        <span class="category category-tech_news">Tech</span>
-        <span class="trend">🔥 5</span>
-    </div>
     <h2><a href="articles/article.html">Fairphone starts rolling out Android 17 today, its ‘fastest’ rollout to date</a></h2>
     <p>Fairphone has officially launched its Android 17 update for the latest Fairphone 6 and Fairphone 6+ devices.
 
@@ -189,24 +189,24 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">AI data startup Eon raises $250M at $7B valuation</a></h2>
-    <p>Eon has reached a $7 billion valuation a year after it hit $4 billion.</p>
+    <h2><a href="articles/article.html">Amid reorganization, Automattic buys an AI design tool for WordPress</a></h2>
+    <p>Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Tue, 01 Dec 2026</span>
+        <span>Thu, 03 Dec 2026</span>
     </div>
 </div>
 
-<div class="card" data-category="ai_ml">
+<div class="card" data-category="tech_news">
     <div class="card-header">
-        <span class="category category-ai_ml">IA/ML</span>
+        <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</a></h2>
-    <p>New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo</p>
+    <h2><a href="articles/article.html">Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck</a></h2>
+    <p>Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $2</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Tue, 01 Dec 2026</span>
+        <span>Thu, 03 Dec 2026</span>
     </div>
 </div>
 
