@@ -36,11 +36,11 @@
             <div class="label">Artículos hoy</div>
         </div>
         <div class="stat">
-            <div class="num">3</div>
+            <div class="num">4</div>
             <div class="label">Categorías</div>
         </div>
         <div class="stat">
-            <div class="num">4</div>
+            <div class="num">5</div>
             <div class="label">Fuentes</div>
         </div>
     </section>
@@ -55,9 +55,9 @@
     new Chart(document.getElementById('categoryChart'), {
         type: 'doughnut',
         data: {
-            labels: ["Android", "Tech", "IA/ML"],
+            labels: ["Tech", "Gadgets", "Android", "IA/ML"],
             datasets: [{
-                data: [1, 6, 3],
+                data: [7, 1, 1, 1],
                 backgroundColor: ['#ff0044', '#00ccff', '#00ff88', '#ffaa00', '#aa44ff']
             }]
         },
@@ -76,6 +76,32 @@
         <h2>🔥 Últimas noticias</h2>
         <div class="card-grid">
             
+<div class="card" data-category="tech_news">
+    <div class="card-header">
+        <span class="category category-tech_news">Tech</span>
+        <span class="trend">🔥 5</span>
+    </div>
+    <h2><a href="articles/article.html">Apple’s robot HomeView may launch next year</a></h2>
+    <p>Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share "design elements" with the c</p>
+    <div class="card-footer">
+        <span>theverge</span>
+        <span>2026-12-08T16:25</span>
+    </div>
+</div>
+
+<div class="card" data-category="gadgets">
+    <div class="card-header">
+        <span class="category category-gadgets">Gadgets</span>
+        <span class="trend">🔥 5</span>
+    </div>
+    <h2><a href="articles/article.html">Commodore Callback 8020 Review: Nostalgic Charm, Real Friction</a></h2>
+    <p>The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.</p>
+    <div class="card-footer">
+        <span>wired</span>
+        <span>Tue, 08 Dec 2026</span>
+    </div>
+</div>
+
 <div class="card" data-category="android">
     <div class="card-header">
         <span class="category category-android">Android</span>
@@ -86,6 +112,32 @@
     <div class="card-footer">
         <span>9to5google</span>
         <span>Wed, 02 Dec 2026</span>
+    </div>
+</div>
+
+<div class="card" data-category="ai_ml">
+    <div class="card-header">
+        <span class="category category-ai_ml">IA/ML</span>
+        <span class="trend">🔥 5</span>
+    </div>
+    <h2><a href="articles/article.html">Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million</a></h2>
+    <p>Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on thi</p>
+    <div class="card-footer">
+        <span>techcrunch</span>
+        <span>Tue, 08 Dec 2026</span>
+    </div>
+</div>
+
+<div class="card" data-category="tech_news">
+    <div class="card-header">
+        <span class="category category-tech_news">Tech</span>
+        <span class="trend">🔥 5</span>
+    </div>
+    <h2><a href="articles/article.html">Microsoft president says AI models converse using "language" humans don't understand</a></h2>
+    <p>Executive floats pre-release testing or halting of models "deemed too dangerous."</p>
+    <div class="card-footer">
+        <span>arstechnica</span>
+        <span>Tue, 08 Dec 2026</span>
     </div>
 </div>
 
@@ -102,16 +154,16 @@
     </div>
 </div>
 
-<div class="card" data-category="ai_ml">
+<div class="card" data-category="tech_news">
     <div class="card-header">
-        <span class="category category-ai_ml">IA/ML</span>
+        <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</a></h2>
-    <p>DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.</p>
+    <h2><a href="articles/article.html">Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round</a></h2>
+    <p>Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Mon, 07 Dec 2026</span>
+        <span>Tue, 08 Dec 2026</span>
     </div>
 </div>
 
@@ -120,24 +172,24 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">Wing and DoorDash ramp up as drone delivery goes mainstream</a></h2>
-    <p>Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.</p>
+    <h2><a href="articles/article.html">Canva launches Cora, a new AI assistant, after layoffs and slowing growth</a></h2>
+    <p>Canva is hoping to attract more users with its Cora assistant after growth slowdown</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Mon, 07 Dec 2026</span>
+        <span>Tue, 08 Dec 2026</span>
     </div>
 </div>
 
-<div class="card" data-category="ai_ml">
+<div class="card" data-category="tech_news">
     <div class="card-header">
-        <span class="category category-ai_ml">IA/ML</span>
+        <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</a></h2>
-    <p>OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.</p>
+    <h2><a href="articles/article.html">Nori launches an AI agent to help families manage their everyday lives</a></h2>
+    <p>SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Mon, 07 Dec 2026</span>
+        <span>Tue, 08 Dec 2026</span>
     </div>
 </div>
 
@@ -146,63 +198,11 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</a></h2>
-    <p>Anything is recommending that its app-building customers migrate to rival Replit.</p>
+    <h2><a href="articles/article.html">TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices</a></h2>
+    <p>The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Sun, 06 Dec 2026</span>
-    </div>
-</div>
-
-<div class="card" data-category="tech_news">
-    <div class="card-header">
-        <span class="category category-tech_news">Tech</span>
-        <span class="trend">🔥 5</span>
-    </div>
-    <h2><a href="articles/article.html">Here are the first photos from NASA’s new Roman Space Telescope</a></h2>
-    <p>NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the cent</p>
-    <div class="card-footer">
-        <span>theverge</span>
-        <span>2026-12-07T18:46</span>
-    </div>
-</div>
-
-<div class="card" data-category="ai_ml">
-    <div class="card-header">
-        <span class="category category-ai_ml">IA/ML</span>
-        <span class="trend">🔥 5</span>
-    </div>
-    <h2><a href="articles/article.html">Amazon’s Echo Time is back down to its Black Friday price</a></h2>
-    <p>Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled de</p>
-    <div class="card-footer">
-        <span>theverge</span>
-        <span>2026-12-07T15:22</span>
-    </div>
-</div>
-
-<div class="card" data-category="tech_news">
-    <div class="card-header">
-        <span class="category category-tech_news">Tech</span>
-        <span class="trend">🔥 5</span>
-    </div>
-    <h2><a href="articles/article.html">The PlayStation 5 is back in stock</a></h2>
-    <p>The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition consol</p>
-    <div class="card-footer">
-        <span>theverge</span>
-        <span>2026-12-07T14:04</span>
-    </div>
-</div>
-
-<div class="card" data-category="tech_news">
-    <div class="card-header">
-        <span class="category category-tech_news">Tech</span>
-        <span class="trend">🔥 5</span>
-    </div>
-    <h2><a href="articles/article.html">Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months</a></h2>
-    <p>The DOJ kept the full details of its deal with TikTok under wraps—even from a federal judge. It only revealed them by quietly updating a press release, WIRED found.</p>
-    <div class="card-footer">
-        <span>wired</span>
-        <span>Mon, 07 Dec 2026</span>
+        <span>Tue, 08 Dec 2026</span>
     </div>
 </div>
 
