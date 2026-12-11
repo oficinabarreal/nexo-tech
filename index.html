@@ -36,11 +36,11 @@
             <div class="label">Artículos hoy</div>
         </div>
         <div class="stat">
-            <div class="num">4</div>
+            <div class="num">2</div>
             <div class="label">Categorías</div>
         </div>
         <div class="stat">
-            <div class="num">5</div>
+            <div class="num">4</div>
             <div class="label">Fuentes</div>
         </div>
     </section>
@@ -55,9 +55,9 @@
     new Chart(document.getElementById('categoryChart'), {
         type: 'doughnut',
         data: {
-            labels: ["Gadgets", "Android", "Tech", "IA/ML"],
+            labels: ["Tech", "Android"],
             datasets: [{
-                data: [1, 1, 5, 3],
+                data: [8, 2],
                 backgroundColor: ['#ff0044', '#00ccff', '#00ff88', '#ffaa00', '#aa44ff']
             }]
         },
@@ -76,16 +76,29 @@
         <h2>🔥 Últimas noticias</h2>
         <div class="card-grid">
             
-<div class="card" data-category="gadgets">
+<div class="card" data-category="tech_news">
     <div class="card-header">
-        <span class="category category-gadgets">Gadgets</span>
+        <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">Commodore Callback 8020 Review: Nostalgic Charm, Real Friction</a></h2>
-    <p>The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.</p>
+    <h2><a href="articles/article.html">The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude</a></h2>
+    <p>Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for t</p>
     <div class="card-footer">
-        <span>wired</span>
-        <span>Tue, 08 Dec 2026</span>
+        <span>theverge</span>
+        <span>2026-12-10T16:59</span>
+    </div>
+</div>
+
+<div class="card" data-category="tech_news">
+    <div class="card-header">
+        <span class="category category-tech_news">Tech</span>
+        <span class="trend">🔥 5</span>
+    </div>
+    <h2><a href="articles/article.html">Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.</a></h2>
+    <p>Panos Panay hints at smart glasses and various form factors.</p>
+    <div class="card-footer">
+        <span>arstechnica</span>
+        <span>Thu, 10 Dec 2026</span>
     </div>
 </div>
 
@@ -94,11 +107,11 @@
         <span class="category category-android">Android</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">Deals: Galaxy Fold 8 $450 off + FREE Buds, Pixelsnap Stand $24, Pixel Watch 5 $115 off, Lenovo Idea Tab $110 off, more</a></h2>
-    <p>You can still land Pixel Watch 5 starting from $285 ($115 off and even lower than the official Black Friday price) as well as the ongoing official discounts on the Pixel 11 lineup at up to $400 off, b</p>
+    <h2><a href="articles/article.html">Android XR audio glasses review: No display, no problem</a></h2>
+    <p>I’ve been waiting for this moment since 2012 — that is over half my life. The idea of smart glasses is tightly integrated into my vision of the future, the way personal computing, robots, or even flyi</p>
     <div class="card-footer">
         <span>9to5google</span>
-        <span>Wed, 02 Dec 2026</span>
+        <span>Thu, 10 Dec 2026</span>
     </div>
 </div>
 
@@ -107,37 +120,11 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</a></h2>
-    <p>Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.</p>
-    <div class="card-footer">
-        <span>techcrunch</span>
-        <span>Wed, 09 Dec 2026</span>
-    </div>
-</div>
-
-<div class="card" data-category="ai_ml">
-    <div class="card-header">
-        <span class="category category-ai_ml">IA/ML</span>
-        <span class="trend">🔥 5</span>
-    </div>
-    <h2><a href="articles/article.html">World Mechanics launches with $30 million to peer inside the AI that powers robots</a></h2>
-    <p>A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.</p>
-    <div class="card-footer">
-        <span>techcrunch</span>
-        <span>Wed, 09 Dec 2026</span>
-    </div>
-</div>
-
-<div class="card" data-category="ai_ml">
-    <div class="card-header">
-        <span class="category category-ai_ml">IA/ML</span>
-        <span class="trend">🔥 5</span>
-    </div>
-    <h2><a href="articles/article.html">OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others</a></h2>
-    <p>OpenAI detailed new safeguards in ChatGPT to intervene in conversations that "show persistent and concerning interest in violence," including automated in-chat warnings, ending conversations, and paus</p>
+    <h2><a href="articles/article.html">The next BioShock is a new shooter called Memento Mori</a></h2>
+    <p>BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the fra</p>
     <div class="card-footer">
         <span>theverge</span>
-        <span>2026-12-09T18:19</span>
+        <span>2026-12-10T20:29</span>
     </div>
 </div>
 
@@ -146,11 +133,24 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">Microsoft president says AI models converse using "language" humans don't understand</a></h2>
-    <p>Executive floats pre-release testing or halting of models "deemed too dangerous."</p>
+    <h2><a href="articles/article.html">The FCC has failed to whack DJI’s latest mole</a></h2>
+    <p>This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI </p>
     <div class="card-footer">
-        <span>arstechnica</span>
-        <span>Tue, 08 Dec 2026</span>
+        <span>theverge</span>
+        <span>2026-12-10T15:00</span>
+    </div>
+</div>
+
+<div class="card" data-category="android">
+    <div class="card-header">
+        <span class="category category-android">Android</span>
+        <span class="trend">🔥 5</span>
+    </div>
+    <h2><a href="articles/article.html">Today’s Android app deals and freebies: STAR WARS KOTOR 1 and 2, MEGA MAN X, Ace Attorney, more</a></h2>
+    <p>Just after the Star Wars: Knights of the Old Republic remake officially leaked this morning, today’s best Google Play app and game deals are headlined by mobile versions of Star Wars: KOTOR and STAR W</p>
+    <div class="card-footer">
+        <span>9to5google</span>
+        <span>Thu, 10 Dec 2026</span>
     </div>
 </div>
 
@@ -159,11 +159,11 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">Former product chief at X launches trust infrastructure startup called Foil</a></h2>
-    <p>A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.</p>
+    <h2><a href="articles/article.html">It shouldn’t be this easy to launch an online smear campaign</a></h2>
+    <p>The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Wed, 09 Dec 2026</span>
+        <span>Thu, 10 Dec 2026</span>
     </div>
 </div>
 
@@ -172,11 +172,11 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months</a></h2>
-    <p>After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is "to organize all of the world’s information" much like Google's mission in its early days</p>
+    <h2><a href="articles/article.html">Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman</a></h2>
+    <p>This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Wed, 09 Dec 2026</span>
+        <span>Thu, 10 Dec 2026</span>
     </div>
 </div>
 
@@ -185,24 +185,24 @@
         <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</a></h2>
-    <p>The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI</p>
+    <h2><a href="articles/article.html">Allstate’s website is down again, while agents complain of continued outages</a></h2>
+    <p>Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Wed, 09 Dec 2026</span>
+        <span>Thu, 10 Dec 2026</span>
     </div>
 </div>
 
-<div class="card" data-category="ai_ml">
+<div class="card" data-category="tech_news">
     <div class="card-header">
-        <span class="category category-ai_ml">IA/ML</span>
+        <span class="category category-tech_news">Tech</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">ChatGPT is once again Apple’s most downloaded free iPhone app in the US</a></h2>
-    <p>ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.</p>
+    <h2><a href="articles/article.html">Sunflower’s AI email app is designed to make your inbox a calmer place</a></h2>
+    <p>With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.</p>
     <div class="card-footer">
         <span>techcrunch</span>
-        <span>Wed, 09 Dec 2026</span>
+        <span>Thu, 10 Dec 2026</span>
     </div>
 </div>
 
