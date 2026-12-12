@@ -36,7 +36,7 @@
             <div class="label">Artículos hoy</div>
         </div>
         <div class="stat">
-            <div class="num">2</div>
+            <div class="num">3</div>
             <div class="label">Categorías</div>
         </div>
         <div class="stat">
@@ -55,9 +55,9 @@
     new Chart(document.getElementById('categoryChart'), {
         type: 'doughnut',
         data: {
-            labels: ["Tech", "Android"],
+            labels: ["Tech", "Android", "IA/ML"],
             datasets: [{
-                data: [8, 2],
+                data: [6, 2, 2],
                 backgroundColor: ['#ff0044', '#00ccff', '#00ff88', '#ffaa00', '#aa44ff']
             }]
         },
@@ -76,19 +76,6 @@
         <h2>🔥 Últimas noticias</h2>
         <div class="card-grid">
             
-<div class="card" data-category="tech_news">
-    <div class="card-header">
-        <span class="category category-tech_news">Tech</span>
-        <span class="trend">🔥 5</span>
-    </div>
-    <h2><a href="articles/article.html">The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude</a></h2>
-    <p>Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for t</p>
-    <div class="card-footer">
-        <span>theverge</span>
-        <span>2026-12-10T16:59</span>
-    </div>
-</div>
-
 <div class="card" data-category="tech_news">
     <div class="card-header">
         <span class="category category-tech_news">Tech</span>
@@ -115,29 +102,29 @@
     </div>
 </div>
 
-<div class="card" data-category="tech_news">
+<div class="card" data-category="ai_ml">
     <div class="card-header">
-        <span class="category category-tech_news">Tech</span>
+        <span class="category category-ai_ml">IA/ML</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">The next BioShock is a new shooter called Memento Mori</a></h2>
-    <p>BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the fra</p>
+    <h2><a href="articles/article.html">OpenAI’s GPT-6.3 Astra arrives with sharper hacking skills and fewer pauses</a></h2>
+    <p>OpenAI launched GPT-6.3 Astra on Friday. Its system card shows the model achieved code execution in Chrome’s renderer in 90% of tests on recent bugs, up from 60% for GPT-6.2 Astra. It meets OpenAI’s C</p>
     <div class="card-footer">
-        <span>theverge</span>
-        <span>2026-12-10T20:29</span>
+        <span>the_next_web_ai</span>
+        <span>Fri, 11 Dec 2026</span>
     </div>
 </div>
 
-<div class="card" data-category="tech_news">
+<div class="card" data-category="ai_ml">
     <div class="card-header">
-        <span class="category category-tech_news">Tech</span>
+        <span class="category category-ai_ml">IA/ML</span>
         <span class="trend">🔥 5</span>
     </div>
-    <h2><a href="articles/article.html">The FCC has failed to whack DJI’s latest mole</a></h2>
-    <p>This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI </p>
+    <h2><a href="articles/article.html">Databricks builds a small AI model to search company data for its agents</a></h2>
+    <p>Databricks has released Instructed-Retriever-2, a search model that its Genie agents call to find evidence in tables, documents and apps such as Slack and Jira. In Databricks’ own tests it beats GPT-6</p>
     <div class="card-footer">
-        <span>theverge</span>
-        <span>2026-12-10T15:00</span>
+        <span>the_next_web_ai</span>
+        <span>Fri, 11 Dec 2026</span>
     </div>
 </div>
 
@@ -151,6 +138,45 @@
     <div class="card-footer">
         <span>9to5google</span>
         <span>Thu, 10 Dec 2026</span>
+    </div>
+</div>
+
+<div class="card" data-category="tech_news">
+    <div class="card-header">
+        <span class="category category-tech_news">Tech</span>
+        <span class="trend">🔥 5</span>
+    </div>
+    <h2><a href="articles/article.html">SpaceX-inspired heat pump startup raises $320M to cool data centers</a></h2>
+    <p>Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.</p>
+    <div class="card-footer">
+        <span>techcrunch</span>
+        <span>Fri, 11 Dec 2026</span>
+    </div>
+</div>
+
+<div class="card" data-category="tech_news">
+    <div class="card-header">
+        <span class="category category-tech_news">Tech</span>
+        <span class="trend">🔥 5</span>
+    </div>
+    <h2><a href="articles/article.html">AI agent Instinct rolls out its own app ahead of WhatsApp removal</a></h2>
+    <p>Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.</p>
+    <div class="card-footer">
+        <span>techcrunch</span>
+        <span>Fri, 11 Dec 2026</span>
+    </div>
+</div>
+
+<div class="card" data-category="tech_news">
+    <div class="card-header">
+        <span class="category category-tech_news">Tech</span>
+        <span class="trend">🔥 5</span>
+    </div>
+    <h2><a href="articles/article.html">Ex-special forces founders raise $24.5M to bring military tactics to disasters</a></h2>
+    <p>Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.</p>
+    <div class="card-footer">
+        <span>techcrunch</span>
+        <span>Fri, 11 Dec 2026</span>
     </div>
 </div>
 
@@ -174,32 +200,6 @@
     </div>
     <h2><a href="articles/article.html">Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman</a></h2>
     <p>This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.</p>
-    <div class="card-footer">
-        <span>techcrunch</span>
-        <span>Thu, 10 Dec 2026</span>
-    </div>
-</div>
-
-<div class="card" data-category="tech_news">
-    <div class="card-header">
-        <span class="category category-tech_news">Tech</span>
-        <span class="trend">🔥 5</span>
-    </div>
-    <h2><a href="articles/article.html">Allstate’s website is down again, while agents complain of continued outages</a></h2>
-    <p>Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.</p>
-    <div class="card-footer">
-        <span>techcrunch</span>
-        <span>Thu, 10 Dec 2026</span>
-    </div>
-</div>
-
-<div class="card" data-category="tech_news">
-    <div class="card-header">
-        <span class="category category-tech_news">Tech</span>
-        <span class="trend">🔥 5</span>
-    </div>
-    <h2><a href="articles/article.html">Sunflower’s AI email app is designed to make your inbox a calmer place</a></h2>
-    <p>With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.</p>
     <div class="card-footer">
         <span>techcrunch</span>
         <span>Thu, 10 Dec 2026</span>
